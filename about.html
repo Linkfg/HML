@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="vi">
+<!-- InstanceBegin template="/Templates/hml-template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- InstanceBeginEditable name="doctitle" -->
+  <title>Giới thiệu — H+ML Coffee</title>
+  <!-- InstanceEndEditable -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/style.css" />
+  <link rel="icon" type="image/png" href="images/logo-tim.png" />
+  <!-- InstanceBeginEditable name="head" -->
+  <!-- InstanceEndEditable -->
+</head>
+<body data-theme="magenta">
+  <div class="ide-topbar">
+    <div class="ide-topbar__left">
+      <span class="ide-dot ide-dot--pink"></span>
+      <span class="ide-dot ide-dot--amber"></span>
+      <span class="ide-dot ide-dot--green"></span>
+      <span class="ide-file"><!-- InstanceBeginEditable name="idefile" -->about.html — H+ML Coffee Workspace<!-- InstanceEndEditable --></span>
+    </div>
+    <div class="ide-topbar__right">
+      <span class="ide-tag d-none d-md-inline">&lt;story version="2.0" /&gt;</span>
+      <button class="theme-switch" id="themeToggle" type="button" aria-label="Chuyển đổi giao diện Dreamweaver">
+        <span class="theme-switch__dot"></span>
+        <span id="themeLabel">Dw Magenta</span>
+      </button>
+    </div>
+  </div>
+
+  <header class="navbar navbar-expand-lg sticky-top hml-navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="brand navbar-brand p-0 m-0">
+        <span class="logo-swap brand__logo">
+          <img src="images/logo-tim.png" alt="H+ML Coffee Logo" class="logo-swap__img logo-swap__img--magenta" />
+          <img src="images/Logo-xanh.png" alt="" aria-hidden="true" class="logo-swap__img logo-swap__img--green" />
+        </span>
+        <div class="brand__text">
+          <span class="brand__name">H+ML <span class="accent-text">COFFEE</span></span>
+          <span class="brand__sub">CODE &amp; ROASTERY</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler hml-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Mở menu điều hướng">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <nav class="navbar-nav mx-auto gap-lg-3 py-3 py-lg-0" aria-label="Điều hướng chính">
+          <a href="index.html" class="nav-link" data-page="index.html">Trang chủ</a>
+          <a href="about.html" class="nav-link" data-page="about.html">Giới thiệu</a>
+          <a href="products.html" class="nav-link" data-page="products.html">Sản phẩm</a>
+          <a href="contact.html" class="nav-link" data-page="contact.html">Liên hệ</a>
+        </nav>
+
+        <div class="navbar__actions d-flex align-items-center gap-2 pb-3 pb-lg-0">
+          <a href="cart.html" class="btn btn--ghost btn--sm">
+            <i class="bi bi-bag-heart me-1"></i>Giỏ hàng
+            <span class="cart-count-badge" id="navCartCount">0</span>
+          </a>
+          <a href="auth.html" class="btn btn--primary btn--sm" id="navAuthLink">
+            <i class="bi bi-person-circle me-1"></i><span>Đăng nhập</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- InstanceBeginEditable name="content" -->
+    <section class="page-hero">
+      <div class="container">
+        <nav aria-label="breadcrumb" class="mb-3">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Giới thiệu</li>
+          </ol>
+        </nav>
+        <span class="section-tag">&lt;section id="about"&gt;</span>
+        <h1 class="section-title">Khi từng dòng code hòa quyện cùng hương cà phê</h1>
+        <p class="section-subtitle mb-0">
+          Cũng giống như cách Dreamweaver giúp thế hệ nhà thiết kế dựng nên những trang web đầu tiên,
+          H+ML Coffee được sinh ra để nuôi dưỡng sự tập trung và niềm vui sáng tạo mỗi ngày.
+        </p>
+      </div>
+    </section>
+
+    <!-- Brand Pillars -->
+    <section class="section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <article class="hml-card">
+              <div class="story-card__index">01 // PHILOSOPHY</div>
+              <h3 class="h5 fw-bold mb-2">Triết lý H+ML</h3>
+              <p class="text-secondary mb-0">
+                <strong>H+ML</strong> không chỉ là phép chơi chữ từ ngôn ngữ đánh dấu web, mà còn là
+                <em>Heart + Mind + Life</em> — đặt trọn tâm huyết vào từng mẻ rang, sự chính xác trong
+                từng gram bột và trải nghiệm thư thái cho khách ghé thăm.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-4 reveal">
+            <article class="hml-card">
+              <div class="story-card__index">02 // SOURCING</div>
+              <h3 class="h5 fw-bold mb-2">Nguồn hạt minh bạch</h3>
+              <p class="text-secondary mb-0">
+                Chúng tôi làm việc trực tiếp với nông trại tại Cầu Đất (Đà Lạt), Sơn La và Ethiopia
+                Yirgacheffe để tuyển chọn 100% trái chín đỏ, giữ trọn vị ngọt hậu tự nhiên.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-4 reveal">
+            <article class="hml-card">
+              <div class="story-card__index">03 // CRAFT</div>
+              <h3 class="h5 fw-bold mb-2">Thiết kế vị giác</h3>
+              <p class="text-secondary mb-0">
+                Mỗi ly cà phê tại H+ML được tinh chỉnh như một giao diện hoàn hảo: cân bằng giữa độ
+                chua thanh (acidity), độ đậm (body) và hậu vị kéo dài, không dư thừa chi tiết.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roasting Craft + Console -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 reveal">
+            <span class="section-tag">&lt;craft mode="artisan" /&gt;</span>
+            <h2 class="section-title">Quy trình rang xay chuẩn mực như một bản build sạch</h2>
+            <p class="text-secondary mb-4">
+              Mỗi mẻ rang đều được theo dõi biểu đồ nhiệt (Roast Curve) theo thời gian thực, đảm bảo sự
+              đồng nhất tuyệt đối trước khi phục vụ.
+            </p>
+            <div class="d-grid gap-3">
+              <div class="d-flex gap-3">
+                <span class="mono-label pt-1">&gt;_</span>
+                <div>
+                  <strong class="d-block">Selection &amp; Cupping</strong>
+                  <span class="text-secondary small">Sàng lọc hạt lỗi thủ công, thử nếm định kỳ mỗi tuần.</span>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <span class="mono-label pt-1">&gt;_</span>
+                <div>
+                  <strong class="d-block">Precision Roasting</strong>
+                  <span class="text-secondary small">Kiểm soát nhiệt độ giúp tôn lên nốt caramel, sô-cô-la và hoa quả.</span>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <span class="mono-label pt-1">&gt;_</span>
+                <div>
+                  <strong class="d-block">Freshness First</strong>
+                  <span class="text-secondary small">Rang mẻ nhỏ mỗi tuần, đóng gói van 1 chiều giữ trọn hương thơm.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 reveal">
+            <div class="roast-console">
+              <div class="roast-console__bar">
+                <span>ROAST_PROFILE.JSON</span>
+                <span class="status-live">● READY</span>
+              </div>
+              <div class="roast-console__body">
+                <div class="roast-row"><span>Region</span><span>Cầu Đất, Đà Lạt (1,550m)</span></div>
+                <div class="roast-row"><span>Process</span><span>Washed &amp; Honey</span></div>
+                <div class="roast-row"><span>Tasting Notes</span><span>Dark Chocolate, Berry, Jasmine</span></div>
+                <div class="roast-row"><span>Roast Level</span><span>Medium (Agtron #58)</span></div>
+                <div>
+                  <div class="d-flex justify-content-between small mb-2">
+                    <span class="text-secondary">Flavor Balance</span>
+                    <span class="accent-text fw-bold">96%</span>
+                  </div>
+                  <div class="progress" style="height: 8px; background: rgba(255,255,255,0.08);">
+                    <div class="progress-bar" style="width: 96%; background: linear-gradient(90deg, var(--accent), var(--coffee-gold));"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workspace & Video -->
+    <section class="section">
+      <div class="container">
+        <div class="mb-4 reveal">
+          <span class="section-tag">&lt;space zones="3" /&gt;</span>
+          <h2 class="section-title">Không gian Workspace &amp; Chill Lounge</h2>
+        </div>
+        <div class="row g-4 mb-5">
+          <div class="col-md-4 reveal">
+            <div class="hml-card">
+              <span class="mono-label">ZONE 01</span>
+              <h3 class="h5 fw-bold mt-2">Focus Studio</h3>
+              <p class="text-secondary mb-0">Bàn gỗ rộng, ổ cắm từng vị trí, ánh sáng ấm chống mỏi mắt cho làm việc sâu.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="hml-card">
+              <span class="mono-label">ZONE 02</span>
+              <h3 class="h5 fw-bold mt-2">Slow Bar Counter</h3>
+              <p class="text-secondary mb-0">Quan sát trực tiếp quy trình pha chế thủ công Pour Over và trò chuyện cùng barista.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="hml-card">
+              <span class="mono-label">ZONE 03</span>
+              <h3 class="h5 fw-bold mt-2">Night Coding Corner</h3>
+              <p class="text-secondary mb-0">Ánh đèn neon tím hồng dịu nhẹ đậm chất Dreamweaver kèm playlist lo-fi &amp; synthwave.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-frame reveal">
+          <video controls preload="metadata" poster="images/banner-hml.jpg">
+            <source src="media/hml-coffee-intro.mp4" type="video/mp4" />
+            Trình duyệt của bạn không hỗ trợ phát video HTML5.
+          </video>
+        </div>
+      </div>
+    </section>
+    <!-- InstanceEndEditable -->
+  </main>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="hmlToastContainer"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-4">
+          <div class="footer__brand">
+            <span class="logo-swap footer__logo">
+              <img src="images/logo-tim.png" alt="H+ML Coffee" class="logo-swap__img logo-swap__img--magenta" />
+              <img src="images/Logo-xanh.png" alt="" aria-hidden="true" class="logo-swap__img logo-swap__img--green" />
+            </span>
+            <div>
+              <strong>H+ML COFFEE</strong>
+              <p>Brewed in Code, Crafted with Soul.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="footer-links d-flex flex-wrap gap-3">
+            <a href="index.html">Trang chủ</a>
+            <a href="about.html">Giới thiệu</a>
+            <a href="products.html">Sản phẩm</a>
+            <a href="cart.html">Giỏ hàng</a>
+            <a href="auth.html">Tài khoản</a>
+            <a href="contact.html">Liên hệ</a>
+          </div>
+        </div>
+        <div class="col-lg-3 text-lg-end">
+          <div class="footer__meta"><span>&lt;/html&gt; &copy; 2026 H+ML Coffee.</span></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts/products-data.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+<!-- InstanceEnd -->
+</html>

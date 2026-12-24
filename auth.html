@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<!-- InstanceBegin template="/Templates/hml-template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- InstanceBeginEditable name="doctitle" -->
+  <title>Đăng nhập &amp; Đăng ký — H+ML Coffee</title>
+  <!-- InstanceEndEditable -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/style.css" />
+  <link rel="icon" type="image/png" href="images/logo-tim.png" />
+  <!-- InstanceBeginEditable name="head" -->
+  <!-- InstanceEndEditable -->
+</head>
+<body data-theme="magenta">
+  <div class="ide-topbar">
+    <div class="ide-topbar__left">
+      <span class="ide-dot ide-dot--pink"></span>
+      <span class="ide-dot ide-dot--amber"></span>
+      <span class="ide-dot ide-dot--green"></span>
+      <span class="ide-file"><!-- InstanceBeginEditable name="idefile" -->auth.html — H+ML Coffee Workspace<!-- InstanceEndEditable --></span>
+    </div>
+    <div class="ide-topbar__right">
+      <span class="ide-tag d-none d-md-inline">&lt;auth validation="jquery" /&gt;</span>
+      <button class="theme-switch" id="themeToggle" type="button" aria-label="Chuyển đổi giao diện Dreamweaver">
+        <span class="theme-switch__dot"></span>
+        <span id="themeLabel">Dw Magenta</span>
+      </button>
+    </div>
+  </div>
+
+  <header class="navbar navbar-expand-lg sticky-top hml-navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="brand navbar-brand p-0 m-0">
+        <span class="logo-swap brand__logo">
+          <img src="images/logo-tim.png" alt="H+ML Coffee Logo" class="logo-swap__img logo-swap__img--magenta" />
+          <img src="images/Logo-xanh.png" alt="" aria-hidden="true" class="logo-swap__img logo-swap__img--green" />
+        </span>
+        <div class="brand__text">
+          <span class="brand__name">H+ML <span class="accent-text">COFFEE</span></span>
+          <span class="brand__sub">CODE &amp; ROASTERY</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler hml-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Mở menu điều hướng">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <nav class="navbar-nav mx-auto gap-lg-3 py-3 py-lg-0" aria-label="Điều hướng chính">
+          <a href="index.html" class="nav-link" data-page="index.html">Trang chủ</a>
+          <a href="about.html" class="nav-link" data-page="about.html">Giới thiệu</a>
+          <a href="products.html" class="nav-link" data-page="products.html">Sản phẩm</a>
+          <a href="contact.html" class="nav-link" data-page="contact.html">Liên hệ</a>
+        </nav>
+
+        <div class="navbar__actions d-flex align-items-center gap-2 pb-3 pb-lg-0">
+          <a href="cart.html" class="btn btn--ghost btn--sm">
+            <i class="bi bi-bag-heart me-1"></i>Giỏ hàng
+            <span class="cart-count-badge" id="navCartCount">0</span>
+          </a>
+          <a href="auth.html" class="btn btn--primary btn--sm" id="navAuthLink">
+            <i class="bi bi-person-circle me-1"></i><span>Đăng nhập</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="authPageWrap">
+    <!-- InstanceBeginEditable name="content" -->
+    <section class="page-hero">
+      <div class="container">
+        <nav aria-label="breadcrumb" class="mb-3">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Tài khoản thành viên</li>
+          </ol>
+        </nav>
+        <span class="section-tag">&lt;member-portal /&gt;</span>
+        <h1 class="section-title">Đăng nhập &amp; Đăng ký thành viên</h1>
+        <p class="section-subtitle mb-0">
+          Tích điểm đổi cà phê miễn phí, nhận mã giảm giá <strong class="accent-text">HML20</strong> và lưu đơn hàng yêu thích của bạn.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Logged-in Status Card -->
+        <div class="hml-card mb-4" id="loggedInCard" style="display: none;">
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-person-check-fill fs-2 accent-text"></i>
+              <div>
+                <div class="small text-secondary">Đang đăng nhập với tài khoản:</div>
+                <strong id="loggedInName">Thành viên</strong>
+                <span class="text-secondary small ms-2">(<span id="loggedInEmail"></span>)</span>
+              </div>
+            </div>
+            <button type="button" class="btn btn--outline btn--sm" id="logoutBtn">
+              <i class="bi bi-box-arrow-right me-1"></i>Đăng xuất
+            </button>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <div class="hml-card p-4 p-md-5">
+              <!-- Bootstrap Nav Tabs -->
+              <ul class="nav nav-pills nav-fill hml-tabs gap-2 mb-4" id="authTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="register-tab" data-bs-toggle="pill" data-bs-target="#registerPane" type="button" role="tab">
+                    <i class="bi bi-person-plus me-1"></i>Đăng ký tài khoản
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="login-tab" data-bs-toggle="pill" data-bs-target="#loginPane" type="button" role="tab">
+                    <i class="bi bi-box-arrow-in-right me-1"></i>Đăng nhập
+                  </button>
+                </li>
+              </ul>
+
+              <div class="tab-content">
+                <!-- Register Form -->
+                <div class="tab-pane fade show active" id="registerPane" role="tabpanel" aria-labelledby="register-tab">
+                  <form id="registerForm" class="d-grid gap-3" novalidate>
+                    <div>
+                      <label for="regName" class="form-label">Họ và tên *</label>
+                      <input type="text" id="regName" class="form-control hml-input" placeholder="Nguyễn Văn A" required />
+                    </div>
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label for="regEmail" class="form-label">Email *</label>
+                        <input type="email" id="regEmail" class="form-control hml-input" placeholder="ban@example.com" required />
+                      </div>
+                      <div class="col-md-6">
+                        <label for="regPhone" class="form-label">Số điện thoại *</label>
+                        <input type="tel" id="regPhone" class="form-control hml-input" placeholder="0901234567" required />
+                      </div>
+                    </div>
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label for="regPassword" class="form-label">Mật khẩu *</label>
+                        <input type="password" id="regPassword" class="form-control hml-input" placeholder="Tối thiểu 6 ký tự" required />
+                        <div class="pw-strength-track mt-2">
+                          <div class="pw-strength-fill" id="pwStrengthFill"></div>
+                        </div>
+                        <small class="text-secondary d-block mt-1" id="pwStrengthText"></small>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="regConfirmPassword" class="form-label">Xác nhận mật khẩu *</label>
+                        <input type="password" id="regConfirmPassword" class="form-control hml-input" placeholder="Nhập lại mật khẩu" required />
+                      </div>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="regAgree" />
+                      <label class="form-check-label small text-secondary" for="regAgree">
+                        Tôi đồng ý với điều khoản thành viên và chính sách bảo mật của H+ML Coffee.
+                      </label>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Tạo tài khoản H+ML Coffee</button>
+                    <p class="small mb-0" id="regFeedback" role="status"></p>
+                  </form>
+                </div>
+
+                <!-- Login Form -->
+                <div class="tab-pane fade" id="loginPane" role="tabpanel" aria-labelledby="login-tab">
+                  <form id="loginForm" class="d-grid gap-3" novalidate>
+                    <div>
+                      <label for="loginEmail" class="form-label">Email đăng nhập</label>
+                      <input type="email" id="loginEmail" class="form-control hml-input" placeholder="demo@hmlcoffee.vn" required />
+                    </div>
+                    <div>
+                      <label for="loginPassword" class="form-label">Mật khẩu</label>
+                      <input type="password" id="loginPassword" class="form-control hml-input" placeholder="••••••" required />
+                    </div>
+                    <div class="small text-secondary">
+                      <i class="bi bi-info-circle me-1 accent-text"></i>
+                      Tài khoản thử nhanh: <code>demo@hmlcoffee.vn</code> / <code>123456</code>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Đăng nhập ngay</button>
+                    <p class="small mb-0" id="loginFeedback" role="status"></p>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- InstanceEndEditable -->
+  </main>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="hmlToastContainer"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-4">
+          <div class="footer__brand">
+            <span class="logo-swap footer__logo">
+              <img src="images/logo-tim.png" alt="H+ML Coffee" class="logo-swap__img logo-swap__img--magenta" />
+              <img src="images/Logo-xanh.png" alt="" aria-hidden="true" class="logo-swap__img logo-swap__img--green" />
+            </span>
+            <div>
+              <strong>H+ML COFFEE</strong>
+              <p>Brewed in Code, Crafted with Soul.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="footer-links d-flex flex-wrap gap-3">
+            <a href="index.html">Trang chủ</a>
+            <a href="about.html">Giới thiệu</a>
+            <a href="products.html">Sản phẩm</a>
+            <a href="cart.html">Giỏ hàng</a>
+            <a href="auth.html">Tài khoản</a>
+            <a href="contact.html">Liên hệ</a>
+          </div>
+        </div>
+        <div class="col-lg-3 text-lg-end">
+          <div class="footer__meta"><span>&lt;/html&gt; &copy; 2026 H+ML Coffee.</span></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts/products-data.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+<!-- InstanceEnd -->
+</html>
