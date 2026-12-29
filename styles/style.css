@@ -258,6 +258,37 @@ body[data-theme="green"] .logo-swap__img--green {
   background: var(--accent-soft);
 }
 
+.hml-dropdown-menu {
+  background: var(--bg-surface);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+  min-width: 220px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), 0 0 22px var(--accent-glow);
+  margin-top: 8px !important;
+}
+
+.hml-dropdown-menu .dropdown-item {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 9px 14px;
+  border-radius: 7px;
+  transition: color var(--transition), background var(--transition), transform var(--transition);
+}
+
+.hml-dropdown-menu .dropdown-item:hover,
+.hml-dropdown-menu .dropdown-item:focus {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  transform: translateX(3px);
+}
+
+.hml-dropdown-menu .dropdown-divider {
+  border-color: var(--border-subtle);
+  margin: 6px 0;
+}
+
 .hml-toggler {
   border: 1px solid var(--border-subtle) !important;
   color: var(--text-primary) !important;
